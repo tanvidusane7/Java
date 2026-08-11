@@ -1,0 +1,22 @@
+import java.util.Scanner;
+
+public class ReplaceIndex {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a string: ");
+        String str = sc.nextLine();
+
+        System.out.print("Enter index: ");
+        int index = sc.nextInt();
+
+        System.out.print("Enter new character: ");
+        char ch = sc.next().charAt(0);
+
+        String result = str.substring(0, index) + ch + str.substring(index + 1);
+
+        System.out.println("New string = " + result);
+
+        sc.close();
+    }
+}
