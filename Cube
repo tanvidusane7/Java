@@ -1,0 +1,40 @@
+class Cube {
+    int length, breadth, height;
+
+    Cube() {
+        length = 1;
+        breadth = 1;
+        height = 1;
+    }
+
+    Cube(int l) {
+        length = l;
+        breadth = l;
+        height = l;
+    }
+
+    Cube(int l, int b, int h) {
+        length = l;
+        breadth = b;
+        height = h;
+    }
+
+    void display() {
+        int volume = length * breadth * height;
+        System.out.println("Length = " + length);
+        System.out.println("Breadth = " + breadth);
+        System.out.println("Height = " + height);
+        System.out.println("Volume = " + volume);
+        System.out.println();
+    }
+
+    public static void main(String[] args) {
+        Cube c1 = new Cube();
+        Cube c2 = new Cube(5);
+        Cube c3 = new Cube(4, 5, 6);
+
+        c1.display();
+        c2.display();
+        c3.display();
+    }
+}
