@@ -1,0 +1,41 @@
+import java.util.Scanner;
+
+public class CalculatorWrapper {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter first number: ");
+        String str1 = sc.nextLine();
+
+        System.out.print("Enter second number: ");
+        String str2 = sc.nextLine();
+
+        System.out.print("Enter operation (+, -, *, /, %): ");
+        char op = sc.nextLine().charAt(0);
+
+        Integer num1 = Integer.valueOf(str1);
+        Integer num2 = Integer.valueOf(str2);
+
+        switch (op) {
+            case '+':
+                System.out.println("Result = " + (num1 + num2));
+                break;
+            case '-':
+                System.out.println("Result = " + (num1 - num2));
+                break;
+            case '*':
+                System.out.println("Result = " + (num1 * num2));
+                break;
+            case '/':
+                System.out.println("Result = " + (num1 / num2));
+                break;
+            case '%':
+                System.out.println("Result = " + (num1 % num2));
+                break;
+            default:
+                System.out.println("Invalid operation");
+        }
+
+        sc.close();
+    }
+}
