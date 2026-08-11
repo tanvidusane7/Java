@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class EvenOddWrapper {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        String str = sc.nextLine();
+
+        Integer obj = Integer.valueOf(str);
+        int num = obj.intValue();
+
+        if (num % 2 == 0)
+            System.out.println("Even");
+        else
+            System.out.println("Odd");
+
+        sc.close();
+    }
+}
