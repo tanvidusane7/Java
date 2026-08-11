@@ -1,0 +1,32 @@
+import java.util.Scanner;
+
+public class LargestWrapper {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter first number: ");
+        String str1 = sc.nextLine();
+
+        System.out.print("Enter second number: ");
+        String str2 = sc.nextLine();
+
+        System.out.print("Enter third number: ");
+        String str3 = sc.nextLine();
+
+        Integer num1 = Integer.valueOf(str1);
+        Integer num2 = Integer.valueOf(str2);
+        Integer num3 = Integer.valueOf(str3);
+
+        int largest = num1;
+
+        if (num2 > largest)
+            largest = num2;
+
+        if (num3 > largest)
+            largest = num3;
+
+        System.out.println("Largest = " + largest);
+
+        sc.close();
+    }
+}
